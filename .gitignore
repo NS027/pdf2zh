@@ -1,2 +1,4 @@
 .env
 output/
+input/
+myenv_pdf2zh/
